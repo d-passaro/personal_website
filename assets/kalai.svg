@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200"><rect width="360" height="200" fill="#f6ebda"/>
+<polyline points="53.0,140.0 120.0,28.0 128.0,87.0 53.0,140.0" stroke="#125b50" stroke-width="2" stroke-linejoin="round" fill="#e6ac75"/>
+<polyline points="53.0,140.0 128.0,87.0 162.0,150.0 53.0,140.0" stroke="#125b50" stroke-width="2" stroke-linejoin="round" fill="#f9dfba"/>
+<polyline points="120.0,28.0 220.0,59.0 128.0,87.0 120.0,28.0" stroke="#125b50" stroke-width="2" stroke-linejoin="round" fill="#9bbfb0"/>
+<polyline points="162.0,150.0 220.0,59.0 128.0,87.0 162.0,150.0" stroke="#125b50" stroke-width="2" stroke-linejoin="round" fill="#5c9b8b"/>
+<polyline points="162.0,150.0 220.0,59.0 207.0,169.0 162.0,150.0" stroke="#125b50" stroke-width="2" stroke-linejoin="round" fill="#bbd5c8"/>
+<polyline points="220.0,59.0 299.0,132.0 207.0,169.0 220.0,59.0" stroke="#125b50" stroke-width="2" stroke-linejoin="round" fill="#df9254"/>
+<circle cx="53.0" cy="140.0" r="5" fill="#125b50"/>
+<circle cx="120.0" cy="28.0" r="5" fill="#125b50"/>
+<circle cx="162.0" cy="150.0" r="5" fill="#125b50"/>
+<circle cx="220.0" cy="59.0" r="5" fill="#125b50"/>
+<circle cx="299.0" cy="132.0" r="5" fill="#125b50"/>
+<circle cx="207.0" cy="169.0" r="5" fill="#125b50"/>
+<circle cx="128.0" cy="87.0" r="5" fill="#125b50"/>
+</svg>
